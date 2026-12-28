@@ -1,2 +1,6 @@
 flask
 gunicorn 
+aiohttp
+aiofiles
+aiosqlite
+telethon
